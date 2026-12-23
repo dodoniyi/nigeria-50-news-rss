@@ -1,7 +1,7 @@
 {
   "Vanguard": {
-    "articles": 20,
-    "error": null
+    "articles": 0,
+    "error": "HTTPSConnectionPool(host='www.vanguardngr.com', port=443): Max retries exceeded with url: /feed/ (Caused by NewConnectionError(\"HTTPSConnection(host='www.vanguardngr.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
   },
   "Premium Times": {
     "articles": 15,
@@ -101,7 +101,7 @@
   },
   "Ripples Nigeria": {
     "articles": 0,
-    "error": "No RSS/Atom entries"
+    "error": "HTTPSConnectionPool(host='www.ripplesnigeria.com', port=443): Read timed out. (read timeout=18)"
   },
   "TVC News": {
     "articles": 10,
