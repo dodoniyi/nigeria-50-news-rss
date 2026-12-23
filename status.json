@@ -1,0 +1,202 @@
+{
+  "Vanguard": {
+    "articles": 20,
+    "error": null
+  },
+  "Premium Times": {
+    "articles": 15,
+    "error": null
+  },
+  "The Guardian Nigeria": {
+    "articles": 0,
+    "error": "403 Client Error: Forbidden for url: https://guardian.ng/feed/"
+  },
+  "Daily Post": {
+    "articles": 20,
+    "error": null
+  },
+  "PM News": {
+    "articles": 20,
+    "error": null
+  },
+  "The Nation": {
+    "articles": 0,
+    "error": "403 Client Error: Forbidden for url: https://thenationonlineng.net/feed/"
+  },
+  "Nigerian Tribune": {
+    "articles": 20,
+    "error": null
+  },
+  "BusinessDay": {
+    "articles": 5,
+    "error": null
+  },
+  "Legit.ng": {
+    "articles": 20,
+    "error": null
+  },
+  "Sahara Reporters": {
+    "articles": 0,
+    "error": "403 Client Error: Forbidden for url: https://saharareporters.com/feeds/latest/feed"
+  },
+  "Information Nigeria": {
+    "articles": 20,
+    "error": null
+  },
+  "Nigerian Eye": {
+    "articles": 20,
+    "error": null
+  },
+  "Linda Ikeji Blog": {
+    "articles": 20,
+    "error": null
+  },
+  "BellaNaija": {
+    "articles": 20,
+    "error": null
+  },
+  "Naija News": {
+    "articles": 20,
+    "error": null
+  },
+  "Channels Television": {
+    "articles": 10,
+    "error": null
+  },
+  "TheCable": {
+    "articles": 0,
+    "error": "403 Client Error: Forbidden for url: https://www.thecable.ng/feed/"
+  },
+  "Daily Trust": {
+    "articles": 14,
+    "error": null
+  },
+  "THISDAY": {
+    "articles": 20,
+    "error": null
+  },
+  "Leadership": {
+    "articles": 10,
+    "error": null
+  },
+  "Blueprint": {
+    "articles": 20,
+    "error": null
+  },
+  "Nairametrics": {
+    "articles": 20,
+    "error": null
+  },
+  "TechCabal": {
+    "articles": 10,
+    "error": null
+  },
+  "Techpoint Africa": {
+    "articles": 0,
+    "error": "403 Client Error: Forbidden for url: https://techpoint.africa/feed/"
+  },
+  "The ICIR": {
+    "articles": 10,
+    "error": null
+  },
+  "Ripples Nigeria": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "TVC News": {
+    "articles": 10,
+    "error": null
+  },
+  "The Sun Nigeria": {
+    "articles": 10,
+    "error": null
+  },
+  "Complete Sports": {
+    "articles": 20,
+    "error": null
+  },
+  "Arise News": {
+    "articles": 20,
+    "error": null
+  },
+  "Punch - Latest News": {
+    "articles": 20,
+    "error": null
+  },
+  "Punch - Featured": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Metro Plus": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Politics": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Business": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Education": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Sports": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Technology": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Entertainment": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Health": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Healthwise": {
+    "articles": 20,
+    "error": null
+  },
+  "Punch - Opinion": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Editorial": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Columns": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Interviews": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Special Features": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Videos": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Panorama": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Interactive": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  },
+  "Punch - Relationships": {
+    "articles": 0,
+    "error": "No RSS/Atom entries"
+  }
+}
