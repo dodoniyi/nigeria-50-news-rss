@@ -1,0 +1,310 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>50 Nigerian News Pages - Source Directory (Initial Snapshot)</title>
+    <link>https://rss.punchng.com/</link>
+    <description>Initial source-directory entries, not current headlines. After deploying GitHub Actions, news items replace this directory as source feeds are fetched. Unverified sites may fail.</description>
+    <language>en-ng</language>
+    <lastBuildDate>Wed, 23 Dec 2026 03:36:02 +0000</lastBuildDate>
+    <item>
+      <title>News source: Vanguard</title>
+      <link>https://www.vanguardngr.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.vanguardngr.com/feed/</description>
+      <guid isPermaLink="false">source:Vanguard</guid>
+    </item>
+    <item>
+      <title>News source: Premium Times</title>
+      <link>https://www.premiumtimesng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.premiumtimesng.com/feed</description>
+      <guid isPermaLink="false">source:Premium Times</guid>
+    </item>
+    <item>
+      <title>News source: The Guardian Nigeria</title>
+      <link>https://guardian.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://guardian.ng/feed/</description>
+      <guid isPermaLink="false">source:The Guardian Nigeria</guid>
+    </item>
+    <item>
+      <title>News source: Daily Post</title>
+      <link>https://dailypost.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://dailypost.ng/feed/</description>
+      <guid isPermaLink="false">source:Daily Post</guid>
+    </item>
+    <item>
+      <title>News source: PM News</title>
+      <link>https://pmnewsnigeria.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://pmnewsnigeria.com/feed/</description>
+      <guid isPermaLink="false">source:PM News</guid>
+    </item>
+    <item>
+      <title>News source: The Nation</title>
+      <link>https://thenationonlineng.net/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://thenationonlineng.net/feed/</description>
+      <guid isPermaLink="false">source:The Nation</guid>
+    </item>
+    <item>
+      <title>News source: Nigerian Tribune</title>
+      <link>https://tribuneonlineng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://tribuneonlineng.com/feed/</description>
+      <guid isPermaLink="false">source:Nigerian Tribune</guid>
+    </item>
+    <item>
+      <title>News source: BusinessDay</title>
+      <link>https://businessday.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://businessday.ng/feed/</description>
+      <guid isPermaLink="false">source:BusinessDay</guid>
+    </item>
+    <item>
+      <title>News source: Legit.ng</title>
+      <link>https://www.legit.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.legit.ng/rss/all.rss</description>
+      <guid isPermaLink="false">source:Legit.ng</guid>
+    </item>
+    <item>
+      <title>News source: Sahara Reporters</title>
+      <link>https://saharareporters.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: http://saharareporters.com/feeds/latest/feed</description>
+      <guid isPermaLink="false">source:Sahara Reporters</guid>
+    </item>
+    <item>
+      <title>News source: Information Nigeria</title>
+      <link>https://www.informationng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.informationng.com/feed</description>
+      <guid isPermaLink="false">source:Information Nigeria</guid>
+    </item>
+    <item>
+      <title>News source: Nigerian Eye</title>
+      <link>https://www.nigerianeye.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.nigerianeye.com/feeds/posts/default</description>
+      <guid isPermaLink="false">source:Nigerian Eye</guid>
+    </item>
+    <item>
+      <title>News source: Linda Ikeji Blog</title>
+      <link>https://www.lindaikejisblog.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.lindaikejisblog.com/feed</description>
+      <guid isPermaLink="false">source:Linda Ikeji Blog</guid>
+    </item>
+    <item>
+      <title>News source: BellaNaija</title>
+      <link>https://www.bellanaija.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.bellanaija.com/feed</description>
+      <guid isPermaLink="false">source:BellaNaija</guid>
+    </item>
+    <item>
+      <title>News source: Naija News</title>
+      <link>https://www.naijanews.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://www.naijanews.com/feed</description>
+      <guid isPermaLink="false">source:Naija News</guid>
+    </item>
+    <item>
+      <title>News source: Channels Television</title>
+      <link>https://www.channelstv.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Channels Television</guid>
+    </item>
+    <item>
+      <title>News source: TheCable</title>
+      <link>https://www.thecable.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:TheCable</guid>
+    </item>
+    <item>
+      <title>News source: Daily Trust</title>
+      <link>https://dailytrust.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Daily Trust</guid>
+    </item>
+    <item>
+      <title>News source: THISDAY</title>
+      <link>https://www.thisdaylive.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:THISDAY</guid>
+    </item>
+    <item>
+      <title>News source: Leadership</title>
+      <link>https://leadership.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Leadership</guid>
+    </item>
+    <item>
+      <title>News source: Blueprint</title>
+      <link>https://blueprint.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Blueprint</guid>
+    </item>
+    <item>
+      <title>News source: Nairametrics</title>
+      <link>https://nairametrics.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Nairametrics</guid>
+    </item>
+    <item>
+      <title>News source: TechCabal</title>
+      <link>https://techcabal.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:TechCabal</guid>
+    </item>
+    <item>
+      <title>News source: Techpoint Africa</title>
+      <link>https://techpoint.africa/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Techpoint Africa</guid>
+    </item>
+    <item>
+      <title>News source: The ICIR</title>
+      <link>https://www.icirnigeria.org/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:The ICIR</guid>
+    </item>
+    <item>
+      <title>News source: Ripples Nigeria</title>
+      <link>https://www.ripplesnigeria.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Ripples Nigeria</guid>
+    </item>
+    <item>
+      <title>News source: TVC News</title>
+      <link>https://www.tvcnews.tv/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:TVC News</guid>
+    </item>
+    <item>
+      <title>News source: The Sun Nigeria</title>
+      <link>https://thesun.ng/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:The Sun Nigeria</guid>
+    </item>
+    <item>
+      <title>News source: Complete Sports</title>
+      <link>https://www.completesports.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Complete Sports</guid>
+    </item>
+    <item>
+      <title>News source: Arise News</title>
+      <link>https://www.arise.tv/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: automatic discovery on update</description>
+      <guid isPermaLink="false">source:Arise News</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Latest News</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/latest_news</description>
+      <guid isPermaLink="false">source:Punch - Latest News</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Featured</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/featured</description>
+      <guid isPermaLink="false">source:Punch - Featured</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Metro Plus</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/metro_plus</description>
+      <guid isPermaLink="false">source:Punch - Metro Plus</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Politics</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/politics</description>
+      <guid isPermaLink="false">source:Punch - Politics</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Business</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/business</description>
+      <guid isPermaLink="false">source:Punch - Business</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Education</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/education</description>
+      <guid isPermaLink="false">source:Punch - Education</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Sports</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/sports</description>
+      <guid isPermaLink="false">source:Punch - Sports</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Technology</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/technology</description>
+      <guid isPermaLink="false">source:Punch - Technology</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Entertainment</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/entertainment</description>
+      <guid isPermaLink="false">source:Punch - Entertainment</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Health</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/health</description>
+      <guid isPermaLink="false">source:Punch - Health</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Healthwise</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/healthwise</description>
+      <guid isPermaLink="false">source:Punch - Healthwise</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Opinion</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/opinion</description>
+      <guid isPermaLink="false">source:Punch - Opinion</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Editorial</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/editorial</description>
+      <guid isPermaLink="false">source:Punch - Editorial</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Columns</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/columns</description>
+      <guid isPermaLink="false">source:Punch - Columns</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Interviews</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/interview</description>
+      <guid isPermaLink="false">source:Punch - Interviews</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Special Features</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/special_feature</description>
+      <guid isPermaLink="false">source:Punch - Special Features</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Videos</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/videos</description>
+      <guid isPermaLink="false">source:Punch - Videos</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Panorama</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/panorama</description>
+      <guid isPermaLink="false">source:Punch - Panorama</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Interactive</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/interactive</description>
+      <guid isPermaLink="false">source:Punch - Interactive</guid>
+    </item>
+    <item>
+      <title>News source: Punch - Relationships</title>
+      <link>https://rss.punchng.com/</link>
+      <description>Source directory entry only; not a news article. Feed candidate: https://rss.punchng.com/v1/category/sex_and_relationship</description>
+      <guid isPermaLink="false">source:Punch - Relationships</guid>
+    </item>
+  </channel>
+</rss>
