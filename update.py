@@ -19,12 +19,16 @@ def read_feed(url):
 def get_entries(source):
     urls=[source['feed']] if source['feed'] else []
     if not urls:
-        r=requests.get(source['page'],headers=HEADERS,timeout=18);r.raise_for_status()
-        soup=BeautifulSoup(r.text,'html.parser')
-        for tag in soup.select('link[rel="alternate"][type]'):
-            if any(t in tag.get('type','') for t in ('rss','atom')) and tag.get('href'):
-                urls.append(urljoin(source['page'],tag['href']))
-        # WordPress default is a candidate, not assumed valid.
+        # A blocked homepage must not abort updates for the other sources.
+        try:
+            r=requests.get(source['page'],headers=HEADERS,timeout=18)
+            r.raise_for_status()
+            soup=BeautifulSoup(r.text,'html.parser')
+            for tag in soup.select('link[rel="alternate"][type]'):
+                if any(t in tag.get('type','') for t in ('rss','atom')) and tag.get('href'):
+                    urls.append(urljoin(source['page'],tag['href']))
+        except requests.RequestException as ex:
+            last=f'Homepage unavailable: {ex}'
         urls.append(source['page'].rstrip('/')+'/feed/')
     for url in dict.fromkeys(urls):
         try:
@@ -61,7 +65,10 @@ if __name__=='__main__':
         for name,items,error in pool.map(get_entries,SOURCES):
             report[name]={'articles':len(items),'error':error}
             for item in items:all_items[item['link']]=item
-    if not all_items:raise RuntimeError('No article feeds accessible; retaining source-directory snapshot')
+    if not all_items:
+        (R/'status.json').write_text(json.dumps(report,indent=2)+'\n')
+        print('No article feeds accessible; retaining initial source-directory snapshot')
+        raise SystemExit(0)
     rss=ET.Element('rss',version='2.0');ch=ET.SubElement(rss,'channel')
     for k,v in {'title':'Nigerian News - 50 Source Pages','link':'https://www.vanguardngr.com/','description':'Independent aggregation of Nigerian publisher headlines. Not affiliated with publishers. Some sources may be unavailable.','language':'en-ng','lastBuildDate':format_datetime(dt.datetime.now(dt.timezone.utc))}.items():ET.SubElement(ch,k).text=v
     for row in sorted(all_items.values(),key=stamp,reverse=True)[:500]:
