@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Vanguard",
+    "page": "https://www.vanguardngr.com/",
+    "feed": "https://www.vanguardngr.com/feed/"
+  },
+  {
+    "name": "Premium Times",
+    "page": "https://www.premiumtimesng.com/",
+    "feed": "https://www.premiumtimesng.com/feed"
+  },
+  {
+    "name": "The Guardian Nigeria",
+    "page": "https://guardian.ng/",
+    "feed": "https://guardian.ng/feed/"
+  },
+  {
+    "name": "Daily Post",
+    "page": "https://dailypost.ng/",
+    "feed": "https://dailypost.ng/feed/"
+  },
+  {
+    "name": "PM News",
+    "page": "https://pmnewsnigeria.com/",
+    "feed": "https://pmnewsnigeria.com/feed/"
+  },
+  {
+    "name": "The Nation",
+    "page": "https://thenationonlineng.net/",
+    "feed": "https://thenationonlineng.net/feed/"
+  },
+  {
+    "name": "Nigerian Tribune",
+    "page": "https://tribuneonlineng.com/",
+    "feed": "https://tribuneonlineng.com/feed/"
+  },
+  {
+    "name": "BusinessDay",
+    "page": "https://businessday.ng/",
+    "feed": "https://businessday.ng/feed/"
+  },
+  {
+    "name": "Legit.ng",
+    "page": "https://www.legit.ng/",
+    "feed": "https://www.legit.ng/rss/all.rss"
+  },
+  {
+    "name": "Sahara Reporters",
+    "page": "https://saharareporters.com/",
+    "feed": "http://saharareporters.com/feeds/latest/feed"
+  },
+  {
+    "name": "Information Nigeria",
+    "page": "https://www.informationng.com/",
+    "feed": "https://www.informationng.com/feed"
+  },
+  {
+    "name": "Nigerian Eye",
+    "page": "https://www.nigerianeye.com/",
+    "feed": "https://www.nigerianeye.com/feeds/posts/default"
+  },
+  {
+    "name": "Linda Ikeji Blog",
+    "page": "https://www.lindaikejisblog.com/",
+    "feed": "https://www.lindaikejisblog.com/feed"
+  },
+  {
+    "name": "BellaNaija",
+    "page": "https://www.bellanaija.com/",
+    "feed": "https://www.bellanaija.com/feed"
+  },
+  {
+    "name": "Naija News",
+    "page": "https://www.naijanews.com/",
+    "feed": "https://www.naijanews.com/feed"
+  },
+  {
+    "name": "Channels Television",
+    "page": "https://www.channelstv.com/",
+    "feed": null
+  },
+  {
+    "name": "TheCable",
+    "page": "https://www.thecable.ng/",
+    "feed": null
+  },
+  {
+    "name": "Daily Trust",
+    "page": "https://dailytrust.com/",
+    "feed": null
+  },
+  {
+    "name": "THISDAY",
+    "page": "https://www.thisdaylive.com/",
+    "feed": null
+  },
+  {
+    "name": "Leadership",
+    "page": "https://leadership.ng/",
+    "feed": null
+  },
+  {
+    "name": "Blueprint",
+    "page": "https://blueprint.ng/",
+    "feed": null
+  },
+  {
+    "name": "Nairametrics",
+    "page": "https://nairametrics.com/",
+    "feed": null
+  },
+  {
+    "name": "TechCabal",
+    "page": "https://techcabal.com/",
+    "feed": null
+  },
+  {
+    "name": "Techpoint Africa",
+    "page": "https://techpoint.africa/",
+    "feed": null
+  },
+  {
+    "name": "The ICIR",
+    "page": "https://www.icirnigeria.org/",
+    "feed": null
+  },
+  {
+    "name": "Ripples Nigeria",
+    "page": "https://www.ripplesnigeria.com/",
+    "feed": null
+  },
+  {
+    "name": "TVC News",
+    "page": "https://www.tvcnews.tv/",
+    "feed": null
+  },
+  {
+    "name": "The Sun Nigeria",
+    "page": "https://thesun.ng/",
+    "feed": null
+  },
+  {
+    "name": "Complete Sports",
+    "page": "https://www.completesports.com/",
+    "feed": null
+  },
+  {
+    "name": "Arise News",
+    "page": "https://www.arise.tv/",
+    "feed": null
+  },
+  {
+    "name": "Punch - Latest News",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/latest_news"
+  },
+  {
+    "name": "Punch - Featured",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/featured"
+  },
+  {
+    "name": "Punch - Metro Plus",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/metro_plus"
+  },
+  {
+    "name": "Punch - Politics",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/politics"
+  },
+  {
+    "name": "Punch - Business",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/business"
+  },
+  {
+    "name": "Punch - Education",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/education"
+  },
+  {
+    "name": "Punch - Sports",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/sports"
+  },
+  {
+    "name": "Punch - Technology",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/technology"
+  },
+  {
+    "name": "Punch - Entertainment",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/entertainment"
+  },
+  {
+    "name": "Punch - Health",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/health"
+  },
+  {
+    "name": "Punch - Healthwise",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/healthwise"
+  },
+  {
+    "name": "Punch - Opinion",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/opinion"
+  },
+  {
+    "name": "Punch - Editorial",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/editorial"
+  },
+  {
+    "name": "Punch - Columns",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/columns"
+  },
+  {
+    "name": "Punch - Interviews",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/interview"
+  },
+  {
+    "name": "Punch - Special Features",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/special_feature"
+  },
+  {
+    "name": "Punch - Videos",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/videos"
+  },
+  {
+    "name": "Punch - Panorama",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/panorama"
+  },
+  {
+    "name": "Punch - Interactive",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/interactive"
+  },
+  {
+    "name": "Punch - Relationships",
+    "page": "https://rss.punchng.com/",
+    "feed": "https://rss.punchng.com/v1/category/sex_and_relationship"
+  }
+]
