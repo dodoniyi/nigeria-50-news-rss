@@ -72,8 +72,8 @@
     "error": null
   },
   "THISDAY": {
-    "articles": 0,
-    "error": "No RSS/Atom entries"
+    "articles": 20,
+    "error": null
   },
   "Leadership": {
     "articles": 0,
