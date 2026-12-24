@@ -52,8 +52,8 @@
     "error": null
   },
   "BellaNaija": {
-    "articles": 20,
-    "error": null
+    "articles": 0,
+    "error": "502 Server Error: Bad Gateway for url: https://www.bellanaija.com/feed/"
   },
   "Naija News": {
     "articles": 20,
