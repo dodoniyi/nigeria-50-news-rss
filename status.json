@@ -76,8 +76,8 @@
     "error": null
   },
   "Leadership": {
-    "articles": 0,
-    "error": "No RSS/Atom entries"
+    "articles": 10,
+    "error": null
   },
   "Blueprint": {
     "articles": 20,
