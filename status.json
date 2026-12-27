@@ -60,8 +60,8 @@
     "error": null
   },
   "Channels Television": {
-    "articles": 10,
-    "error": null
+    "articles": 0,
+    "error": "HTTPSConnectionPool(host='www.channelstv.com', port=443): Read timed out. (read timeout=18)"
   },
   "TheCable": {
     "articles": 0,
