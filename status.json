@@ -4,8 +4,8 @@
     "error": null
   },
   "Premium Times": {
-    "articles": 0,
-    "error": "No RSS/Atom entries"
+    "articles": 15,
+    "error": null
   },
   "The Guardian Nigeria": {
     "articles": 0,
@@ -96,8 +96,8 @@
     "error": "403 Client Error: Forbidden for url: https://techpoint.africa/feed/"
   },
   "The ICIR": {
-    "articles": 0,
-    "error": "403 Client Error: Forbidden for url: https://www.icirnigeria.org/feed/"
+    "articles": 10,
+    "error": null
   },
   "Ripples Nigeria": {
     "articles": 20,
