@@ -160,8 +160,8 @@
     "error": "No RSS/Atom entries"
   },
   "Punch - Healthwise": {
-    "articles": 0,
-    "error": "No RSS/Atom entries"
+    "articles": 20,
+    "error": null
   },
   "Punch - Opinion": {
     "articles": 0,
