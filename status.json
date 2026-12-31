@@ -96,8 +96,8 @@
     "error": "403 Client Error: Forbidden for url: https://techpoint.africa/feed/"
   },
   "The ICIR": {
-    "articles": 10,
-    "error": null
+    "articles": 0,
+    "error": "403 Client Error: Forbidden for url: https://www.icirnigeria.org/comments/feed/"
   },
   "Ripples Nigeria": {
     "articles": 20,
